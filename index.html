@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Dinoco Trading — used cooking oil sourcing, trading and brokerage in Malaysia.">
+<title>Dinoco Trading | Connecting Markets</title>
+<style>
+:root{--black:#090909;--panel:#11110f;--gold:#c9a45c;--gold2:#e4c783;--muted:#b9b5aa;--white:#f7f4ed;--line:rgba(201,164,92,.25)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--black);color:var(--white);font-family:Arial,Helvetica,sans-serif;line-height:1.65}
+a{color:inherit;text-decoration:none}.wrap{width:min(1160px,90%);margin:auto}
+header{position:sticky;top:0;z-index:5;background:rgba(9,9,9,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font-family:Georgia,serif;letter-spacing:3px;font-size:20px;color:var(--gold2);font-weight:bold}.brand small{display:block;font:9px Arial;letter-spacing:4px;color:#aaa;margin-top:2px}
+.links{display:flex;gap:28px;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:#ddd}.links a:hover{color:var(--gold2)}
+.menu{display:none;background:none;border:1px solid var(--line);color:var(--gold2);padding:8px 12px}
+.hero{min-height:660px;display:flex;align-items:center;position:relative;overflow:hidden;background:radial-gradient(ellipse at 78% 45%,rgba(174,130,52,.18),transparent 38%),linear-gradient(110deg,#090909 0%,#11100d 58%,#17130c 100%)}
+.hero:after{content:"";position:absolute;right:-12%;top:10%;width:58%;height:80%;border:1px solid rgba(201,164,92,.2);transform:rotate(-24deg);box-shadow:0 0 0 35px rgba(201,164,92,.025),0 0 0 70px rgba(201,164,92,.02)}
+.eyebrow{color:var(--gold);font-size:11px;letter-spacing:4px;text-transform:uppercase}.hero h1{font:clamp(48px,8vw,94px)/1.02 Georgia,serif;letter-spacing:2px;margin:24px 0 18px;max-width:800px}.hero h1 span{color:var(--gold2)}.hero p{max-width:550px;color:#c8c3b8;font-size:16px}.actions{display:flex;gap:14px;margin-top:34px;flex-wrap:wrap}
+.btn{display:inline-block;padding:14px 23px;border:1px solid var(--gold);font-size:11px;letter-spacing:1.8px;text-transform:uppercase}.btn.primary{background:var(--gold);color:#111;font-weight:bold}.btn:hover{background:var(--gold2);color:#111}
+section{padding:100px 0}.section-head{max-width:700px;margin-bottom:48px}.section-head h2{font:clamp(34px,5vw,52px)/1.1 Georgia,serif;margin:12px 0;color:var(--white)}.section-head p{color:var(--muted)}
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:70px;align-items:center}.statement{font:clamp(25px,3.3vw,38px)/1.35 Georgia,serif;color:#eee}.statement span{color:var(--gold2)}.about-card{border:1px solid var(--line);padding:38px;background:linear-gradient(145deg,#171612,#0d0d0c)}.about-card .num{font:52px Georgia;color:var(--gold)}.about-card p{color:var(--muted);margin-bottom:0}
+.dark-section{background:#10100e;border-top:1px solid #211e17;border-bottom:1px solid #211e17}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{padding:30px 26px;min-height:230px;border:1px solid var(--line);background:linear-gradient(145deg,#171612,#0c0c0b)}.card .index{font:13px Georgia;color:var(--gold)}.card h3{font:25px Georgia;margin:24px 0 10px}.card p{font-size:14px;color:var(--muted);margin:0}
+.products{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.product{border-top:1px solid var(--gold);padding:22px 16px;background:#11110f}.product h3{font:21px Georgia;color:var(--gold2);margin:0 0 8px}.product p{font-size:13px;color:var(--muted);margin:0}
+.callout{padding:58px;border:1px solid var(--line);background:radial-gradient(ellipse at right,rgba(201,164,92,.12),transparent 55%),#11110f;display:flex;align-items:center;justify-content:space-between;gap:30px}.callout h2{font:clamp(30px,4vw,46px) Georgia;margin:8px 0}.callout p{color:var(--muted);max-width:570px}
+.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:55px}.contact-info p{color:var(--muted)}.contact-form{display:grid;gap:14px}.contact-form input,.contact-form textarea,.contact-form select{width:100%;padding:15px;background:#121210;border:1px solid #393326;color:#fff;font:14px Arial}.contact-form textarea{min-height:120px;resize:vertical}.contact-form button{cursor:pointer}
+footer{border-top:1px solid var(--line);padding:28px 0;color:#928d82;font-size:12px}.footer-row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.note{font-size:11px;color:#817b70;margin-top:14px}
+@media(max-width:800px){.links{display:none;position:absolute;top:78px;left:0;right:0;padding:22px 5%;background:#0d0d0b;flex-direction:column;gap:18px;border-bottom:1px solid var(--line)}.links.open{display:flex}.menu{display:block}.hero{min-height:590px}.about-grid,.contact-grid{grid-template-columns:1fr;gap:32px}.cards{grid-template-columns:1fr}.products{grid-template-columns:repeat(2,1fr)}.callout{padding:34px;display:block}.callout .btn{margin-top:14px}section{padding:72px 0}}
+@media(max-width:420px){.products{grid-template-columns:1fr}.hero h1{font-size:48px}.brand{font-size:17px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="brand" href="#home">DINOCO TRADING<small>TRADING · BROKERAGE · SOURCING</small></a>
+<button class="menu" aria-label="Open menu" onclick="document.querySelector('.links').classList.toggle('open')">MENU</button>
+<div class="links"><a href="#about">About</a><a href="#services">Services</a><a href="#products">Products</a><a href="#contact">Contact</a></div>
+</nav></div></header>
+<main>
+<section class="hero" id="home"><div class="wrap" style="position:relative;z-index:1">
+<div class="eyebrow">Independent Trading & Brokerage</div>
+<h1>CONNECTING<br><span>MARKETS.</span><br>CREATING VALUE.</h1>
+<p>Connecting suppliers and buyers of Used Cooking Oil (UCO) through reliable sourcing, responsive brokerage and practical trade coordination.</p>
+<div class="actions"><a class="btn primary" href="#services">Explore Our Services</a><a class="btn" href="#contact">Start a Conversation</a></div>
+</div></section>
+<section id="about"><div class="wrap about-grid">
+<div><div class="eyebrow">Who We Are</div><p class="statement">A resourceful partner for businesses seeking <span>reliable connections</span> and new opportunities across markets.</p></div>
+<div class="about-card"><div class="num">01</div><h3 style="font:27px Georgia;margin:5px 0 12px">Our Approach</h3><p>Dinoco Trading focuses on connecting Used Cooking Oil (UCO) suppliers, buyers and business partners. We aim to make sourcing and trade coordination straightforward, transparent and commercially practical.</p></div>
+</div></section>
+<section class="dark-section" id="services"><div class="wrap">
+<div class="section-head"><div class="eyebrow">What We Do</div><h2>Business built on<br><span style="color:var(--gold2)">connections.</span></h2><p>Flexible commercial support designed around each opportunity and the needs of our business partners.</p></div>
+<div class="cards">
+<div class="card"><div class="index">01 / BROKERAGE</div><h3>Trade Facilitation</h3><p>Connecting potential buyers and sellers, supporting commercial discussions and helping move opportunities forward.</p></div>
+<div class="card"><div class="index">02 / SOURCING</div><h3>Product Sourcing</h3><p>Helping businesses identify potential supply sources and suitable product opportunities based on their requirements.</p></div>
+<div class="card"><div class="index">03 / COORDINATION</div><h3>Trade Support</h3><p>Coordinating enquiries, quotations and communication between relevant parties throughout a transaction.</p></div>
+</div></div></section>
+<section id="products"><div class="wrap">
+<div class="section-head"><div class="eyebrow">Areas of Interest</div><h2>Products & opportunities.</h2><p>Our main focus is Used Cooking Oil (UCO), with additional trading and sourcing opportunities in selected palm-based products and related commodities.</p></div>
+<div class="products">
+<div class="product"><h3>Used Cooking Oil</h3><p>Our primary focus: UCO sourcing and trading enquiries.</p></div>
+<div class="product"><h3>Crude Palm Oil</h3><p>CPO sourcing and trade enquiries.</p></div>
+<div class="product"><h3>Palm Olein</h3><p>Refined palm olein opportunities.</p></div>
+<div class="product"><h3>Palm By-products</h3><p>Selected palm-based products and related commodities.</p></div>
+</div><p class="note">Product availability, specifications, volumes and commercial terms are subject to confirmation for each enquiry.</p>
+</div></section>
+<section class="dark-section"><div class="wrap"><div class="callout">
+<div><div class="eyebrow">Let's Build a Connection</div><h2>Your next opportunity<br>starts with a conversation.</h2><p>Tell us what you are looking to buy, sell or source. We welcome relevant business enquiries and potential collaborations.</p></div>
+<a class="btn primary" href="#contact">Contact Dinoco</a>
+</div></div></section>
+<section id="contact"><div class="wrap contact-grid">
+<div class="contact-info"><div class="eyebrow">Get In Touch</div><h2 style="font:clamp(36px,5vw,52px) Georgia;margin:12px 0">Let's talk business.</h2><p>For product enquiries, sourcing requests or potential partnerships, send us a message.</p><p style="color:var(--gold2)">DINOCO TRADING</p><p>Email: <span style="color:#ddd">[Your business email]</span><br>Phone / WhatsApp: <span style="color:#ddd">[Your business number]</span><br>Location: Malaysia</p><p class="note">Replace the contact placeholders with your official company details before publishing.</p></div>
+<form class="contact-form" onsubmit="event.preventDefault();alert('This is a design preview. Connect a form service or business email before publishing.');">
+<input aria-label="Name" placeholder="Your name" required>
+<input type="email" aria-label="Email" placeholder="Your email address" required>
+<select aria-label="Enquiry type"><option>Type of enquiry</option><option>Buying enquiry</option><option>Selling enquiry</option><option>Product sourcing</option><option>Business partnership</option><option>Other</option></select>
+<textarea aria-label="Message" placeholder="Tell us about your requirements"></textarea>
+<button class="btn primary" type="submit">Submit Enquiry</button>
+</form>
+</div></section>
+</main>
+<footer><div class="wrap footer-row"><span>© <span id="year"></span> Dinoco Trading. All rights reserved.</span><span>Connecting Markets. Creating Opportunities.</span></div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>
